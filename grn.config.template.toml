@@ -1,0 +1,8 @@
+api_base_url = "https://public-api.granola.ai"
+request_timeout_ms = 30000
+default_page_size = 10
+
+# Prefer GRN_API_KEY in the process environment or .env.
+# This fallback exists only for simple local tooling.
+[auth]
+api_key = ""
